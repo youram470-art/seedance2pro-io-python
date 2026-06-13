@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seedance2pro-io"
+version = "0.1.0"
+description = "Python metadata helper package for https://seedance2pro.io blog and Next.js publishing workflows"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [{ name = "seedance2pro.io", email = "support@seedance2pro.io" }]
+
+[project.urls]
+Homepage = "https://seedance2pro.io"
+Documentation = "https://seedance2pro.io/docs"
+Repository = "https://github.com/youram470-art/seedance2pro-io-python"
+Issues = "https://github.com/youram470-art/seedance2pro-io-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
